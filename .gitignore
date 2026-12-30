@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+
+# Build files
+build/
+dist/
+coverage/
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Packet captures
+*.pcap
+*.pcapng
+
+# Logs
+*.log
+
+# Environment variables
+.env*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
